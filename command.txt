@@ -1,0 +1,15 @@
+az version
+az extension add --name containerapp --upgrade
+az bicep version
+
+set -euo pipefail
+PARTNER_TENANT_ID="d3076614-0f65-41a8-95fb-c097470ae88d"
+SUB="8b851c0f-92f0-4cea-86c5-9ad93f5e60d9"
+RG="aoai-partner-rg"
+LOCATION="swedencentral"
+DEPLOYMENT="aoai-partner-platform"
+PARAMS="infra/bicep/partner.parameters.local.json"
+
+az login --tenant "$PARTNER_TENANT_ID"
+az account set --subscription "$SUB"
+az account show --query '{tenantId:tenantId,subscriptionId:id,name:name}' -o json
