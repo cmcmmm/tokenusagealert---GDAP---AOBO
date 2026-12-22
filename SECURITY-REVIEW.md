@@ -3,6 +3,8 @@
 **Review date:** 2026-12-21
 **Scope:** Static review of application authentication and the Container Apps deployment/configuration path. This review did not inspect the live Azure environment or execute penetration tests.
 
+For the full Security Team presentation (product, architecture, identity matrix and all findings), see [docs/security-review-briefing.md](docs/security-review-briefing.md). The finding below corresponds to F-01 there.
+
 ## Findings
 
 ### HIGH — Public ingress can be deployed before authentication is enforced

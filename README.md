@@ -9,6 +9,7 @@ Token usage monitoring and alerting.
 - [Administrator and customer end-to-end handbook (Chinese)](docs/operations-handbook.md)
 - [Customer Lighthouse onboarding through Azure Portal (Chinese)](infra/lighthouse/README.md)
 - [Technical design (Chinese)](docs/technical-design.md)
+- [Security Team review briefing (Chinese)](docs/security-review-briefing.md) — product, architecture, trust boundaries, identity matrix, findings and remediation plan.
 - [RPI implementation plan (Chinese)](docs/rpi-implementation-plan.md)
 - [Infrastructure and deployment reference](infra/bicep/README.md)
 
